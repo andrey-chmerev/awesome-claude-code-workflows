@@ -47,6 +47,7 @@ Workflows that structure the development cycle into distinct planning, building,
 - [Solopreneur sprint](https://github.com/pcatattacks/solopreneur-plugin) - Parallel feature building with isolated git branches per feature, auto git checkpointing after every skill completion, and agent team kickoff meetings where agents debate approach.
 - [gmickel-claude-marketplace](https://github.com/gmickel/gmickel-claude-marketplace) - Plan-first workflows (Flow-Next), Ralph autonomous mode for overnight coding, multi-model review gates, re-anchoring to prevent drift, receipt-based gating. 548 stars.
 - [shinpr/claude-code-workflows](https://github.com/shinpr/claude-code-workflows) - Production-ready dev workflows with specialized AI agents. Includes frontend plugin with React-specific agents (component architecture, Testing Library, TypeScript-first quality checks) and UI Spec generation.
+- [3sessions VibeCoding Workflow](https://github.com/Shomiko/3sessions_VibeCoding_workflow) - Plan, build, and accept as three separate sessions for Claude Code, Cursor and Codex, combining four Agent Skills, a Claude Code plugin, and Cursor rules. The acceptance session verifies only check-command exit codes, never the agent's self-report.
 
 ## Multi-Agent Orchestration
 
